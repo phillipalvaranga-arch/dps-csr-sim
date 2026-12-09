@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DPS CSR Simulator - practice for the Texas driver license counter</title>
+<meta name="description" content="Practice simulator for a Texas driver license counter job: fictional customers, study cards, interview prep. Not affiliated with Texas DPS.">
+<meta name="theme-color" content="#14325c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="update" class="update" hidden><span>Update available - a newer version of this app is ready.</span><button id="updBtn" type="button">Refresh now</button></div>
+<header class="top">
+  <div class="tr"><a class="brand" href="#/home"><img src="icons/icon-192.png" alt="" width="36" height="36"><span>DPS CSR Simulator</span></a></div>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="disc">Practice simulator &mdash; not affiliated with Texas DPS. All customers and documents are fictional.</div>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="foot">
+  <div>App version v1 &middot; Rules checked December 9, 2026 against dps.texas.gov and the sources listed in Sources &middot; Practice only - not legal advice or official DPS training. Always follow current DPS policy.</div>
+  <div class="tiny">Never type a real license number, SSN, birth date or any real person&rsquo;s information here. Progress stays on this device only.</div>
+</footer>
+<script src="data.js"></script>
+<script src="scenarios.js"></script>
+<script src="interview.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
